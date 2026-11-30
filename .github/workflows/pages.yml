@@ -1,0 +1,57 @@
+# GitHub Pages 云端只读展示站自动构建与部署
+#
+# 触发时机：
+# 1. main 分支代码更新（含简报/模板改动）
+# 2. 每日 daily-digest 工作流完成后自动刷新（因为 daily-digest 提交带 [skip ci]，不会触发 push）
+# 3. Actions 页面手动触发
+name: deploy-pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_run:
+    workflows: ["daily-digest"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install build dependency
+        run: pip install PyYAML
+
+      - name: Build static newsreader site
+        run: python scripts/build_pages.py --output site
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -6,6 +6,7 @@ venv/
 *.egg-info/
 dist/
 build/
+site/
 .pytest_cache/
 
 # 运行数据：默认全部忽略，但**保留**云端网页版需要读取的内容——
