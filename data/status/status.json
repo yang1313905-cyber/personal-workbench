@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-10T08:01:40",
+  "last_run": "2026-12-11T08:01:35",
   "items_fetched": 241,
   "fetch_errors": [
     {
@@ -7,13 +7,13 @@
       "error": "HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/information-flow?channel=global-channel&accept=article&limit=20 (Caused by NameResolutionError"
     }
   ],
-  "updated_at": "2026-12-10T08:02:44",
+  "updated_at": "2026-12-11T08:02:43",
   "module": "news_digest",
-  "digest_date": "2026-12-10",
+  "digest_date": "2026-12-11",
   "items_kept": 192,
   "used_llm": true,
   "llm_error": null,
-  "output_file": "/home/runner/work/personal-workbench/personal-workbench/data/output/digest-2026-12-10.md",
+  "output_file": "/home/runner/work/personal-workbench/personal-workbench/data/output/digest-2026-12-11.md",
   "push": {
     "smtp": true
   },
@@ -112,14 +112,19 @@
       "time": "2026-12-10T08:02:44",
       "where": "fetch",
       "message": "1 个来源抓取失败: wallstreetcn"
+    },
+    {
+      "time": "2026-12-11T08:02:43",
+      "where": "fetch",
+      "message": "1 个来源抓取失败: wallstreetcn"
     }
   ],
   "last_error": {
-    "time": "2026-12-10T08:02:44",
+    "time": "2026-12-11T08:02:43",
     "where": "fetch",
     "message": "1 个来源抓取失败: wallstreetcn"
   },
-  "attempt_date": "2026-12-10",
+  "attempt_date": "2026-12-11",
   "attempt_count": 1,
   "items_shown": 45,
   "items_available": 192
