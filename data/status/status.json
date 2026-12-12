@@ -1,28 +1,23 @@
 {
-  "last_run": "2026-12-11T08:01:35",
-  "items_fetched": 241,
+  "last_run": "2026-12-12T08:01:40",
+  "items_fetched": 238,
   "fetch_errors": [
     {
       "source": "wallstreetcn",
       "error": "HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/information-flow?channel=global-channel&accept=article&limit=20 (Caused by NameResolutionError"
     }
   ],
-  "updated_at": "2026-12-11T08:02:43",
+  "updated_at": "2026-12-12T08:02:38",
   "module": "news_digest",
-  "digest_date": "2026-12-11",
-  "items_kept": 192,
+  "digest_date": "2026-12-12",
+  "items_kept": 193,
   "used_llm": true,
   "llm_error": null,
-  "output_file": "/home/runner/work/personal-workbench/personal-workbench/data/output/digest-2026-12-11.md",
+  "output_file": "/home/runner/work/personal-workbench/personal-workbench/data/output/digest-2026-12-12.md",
   "push": {
     "smtp": true
   },
   "errors": [
-    {
-      "time": "2026-10-19T11:01:57",
-      "where": "llm",
-      "message": "500 Server Error: Internal Server Error for url: https://open.bigmodel.cn/api/paas/v4/chat/completions"
-    },
     {
       "time": "2026-10-19T11:06:48",
       "where": "llm",
@@ -117,15 +112,20 @@
       "time": "2026-12-11T08:02:43",
       "where": "fetch",
       "message": "1 个来源抓取失败: wallstreetcn"
+    },
+    {
+      "time": "2026-12-12T08:02:38",
+      "where": "fetch",
+      "message": "1 个来源抓取失败: wallstreetcn"
     }
   ],
   "last_error": {
-    "time": "2026-12-11T08:02:43",
+    "time": "2026-12-12T08:02:38",
     "where": "fetch",
     "message": "1 个来源抓取失败: wallstreetcn"
   },
-  "attempt_date": "2026-12-11",
+  "attempt_date": "2026-12-12",
   "attempt_count": 1,
   "items_shown": 45,
-  "items_available": 192
+  "items_available": 193
 }
