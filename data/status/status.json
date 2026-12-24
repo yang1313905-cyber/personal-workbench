@@ -1,32 +1,23 @@
 {
-  "last_run": "2026-12-23T08:01:35",
-  "items_fetched": 211,
+  "last_run": "2026-12-24T08:01:34",
+  "items_fetched": 239,
   "fetch_errors": [
-    {
-      "source": "reuters-google",
-      "error": "429 Client Error: Too Many Requests for url: [redacted-url]"
-    },
     {
       "source": "wallstreetcn",
       "error": "HTTPSConnectionPool(host='api-one.wallstcn.com', port=443): Max retries exceeded with url: /apiv1/content/information-flow?channel=global-channel&accept=article&limit=20 (Caused by NameResolutionError"
     }
   ],
-  "updated_at": "2026-12-23T08:02:16",
+  "updated_at": "2026-12-24T08:02:16",
   "module": "news_digest",
-  "digest_date": "2026-12-23",
-  "items_kept": 164,
+  "digest_date": "2026-12-24",
+  "items_kept": 186,
   "used_llm": true,
   "llm_error": null,
-  "output_file": "/home/runner/work/personal-workbench/personal-workbench/data/output/digest-2026-12-23.md",
+  "output_file": "/home/runner/work/personal-workbench/personal-workbench/data/output/digest-2026-12-24.md",
   "push": {
     "smtp": true
   },
   "errors": [
-    {
-      "time": "2026-12-04T08:02:34",
-      "where": "fetch",
-      "message": "1 个来源抓取失败: wallstreetcn"
-    },
     {
       "time": "2026-12-05T08:02:49",
       "where": "fetch",
@@ -121,15 +112,20 @@
       "time": "2026-12-23T08:02:16",
       "where": "fetch",
       "message": "2 个来源抓取失败: reuters-google; wallstreetcn"
+    },
+    {
+      "time": "2026-12-24T08:02:16",
+      "where": "fetch",
+      "message": "1 个来源抓取失败: wallstreetcn"
     }
   ],
   "last_error": {
-    "time": "2026-12-23T08:02:16",
+    "time": "2026-12-24T08:02:16",
     "where": "fetch",
-    "message": "2 个来源抓取失败: reuters-google; wallstreetcn"
+    "message": "1 个来源抓取失败: wallstreetcn"
   },
-  "attempt_date": "2026-12-23",
+  "attempt_date": "2026-12-24",
   "attempt_count": 1,
   "items_shown": 45,
-  "items_available": 164
+  "items_available": 186
 }
